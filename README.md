@@ -29,3 +29,8 @@ Open `index.html` in a browser, or serve the repository directory with any stati
 ## Content note
 
 Documentation describes currently documented Zorly functionality. Features still under development are identified as such rather than presented as available.
+
+
+## Latest documented update
+
+The help center now includes release notes for message reactions, editing and deleting community messages, channel-local message filtering, and free profile customisation. The message search guide is intentionally described as a filter over the currently loaded channel history, not a global search feature.
