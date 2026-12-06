@@ -1,0 +1,155 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#1b1b22">
+  <meta name="description" content="The official Zorly help center. Learn how to get started, create communities, chat, and manage your account.">
+  <title>Zorly Docs — Help center</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="app-shell">
+    <aside class="sidebar" id="sidebar">
+      <a class="brand" href="#overview" aria-label="Zorly documentation home">
+        <span class="brand-mark">z</span><span>Zorly<span class="brand-docs"> docs</span></span>
+      </a>
+      <div class="sidebar-label">DOCUMENTATION</div>
+      <nav class="side-nav" aria-label="Documentation">
+        <a class="nav-link active" href="#overview" data-section="overview"><span class="nav-icon">⌂</span>Overview</a>
+        <div class="nav-group-label">GETTING STARTED</div>
+        <a class="nav-link" href="#quick-start" data-section="quick-start"><span class="nav-icon">✦</span>Quick start</a>
+        <a class="nav-link" href="#account" data-section="account"><span class="nav-icon">◉</span>Your account</a>
+        <div class="nav-group-label">USING ZORLY</div>
+        <a class="nav-link" href="#communities" data-section="communities"><span class="nav-icon">▦</span>Communities</a>
+        <a class="nav-link" href="#channels" data-section="channels"><span class="nav-icon">#</span>Channels & messages</a>
+        <a class="nav-link" href="#friends" data-section="friends"><span class="nav-icon">♡</span>Friends & DMs</a>
+        <a class="nav-link" href="#roles" data-section="roles"><span class="nav-icon">♙</span>Members & roles</a>
+        <div class="nav-group-label">HELP</div>
+        <a class="nav-link" href="#safety" data-section="safety"><span class="nav-icon">◇</span>Safety & privacy</a>
+        <a class="nav-link" href="#faq" data-section="faq"><span class="nav-icon">?</span>FAQ</a>
+        <a class="nav-link" href="#troubleshooting" data-section="troubleshooting"><span class="nav-icon">⌁</span>Troubleshooting</a>
+      </nav>
+      <div class="sidebar-bottom">
+        <div class="sidebar-note"><span class="status-dot"></span><div><strong>Zorly Docs</strong><small>Help center</small></div></div>
+        <a class="back-link" href="https://zorly.dpdns.org">← Back to Zorly</a>
+      </div>
+    </aside>
+
+    <main class="main">
+      <header class="topbar">
+        <button class="mobile-menu" id="menuButton" aria-label="Open navigation" aria-expanded="false">☰</button>
+        <div class="breadcrumbs"><span>Documentation</span><span class="crumb-slash">/</span><strong id="crumbCurrent">Overview</strong></div>
+        <a class="top-link" href="https://zorly.dpdns.org">Open Zorly <span>↗</span></a>
+      </header>
+
+      <div class="content-wrap">
+        <div class="search-wrap">
+          <span class="search-icon">⌕</span>
+          <input id="docSearch" type="search" placeholder="Search the documentation..." autocomplete="off" aria-label="Search documentation">
+          <kbd>Ctrl K</kbd>
+          <div class="search-results" id="searchResults" role="listbox" aria-label="Search results"></div>
+        </div>
+
+        <article class="doc-content">
+          <section class="doc-section" id="overview" data-title="Overview">
+            <div class="eyebrow"><span class="eyebrow-dot"></span>THE ZORLY HELP CENTER</div>
+            <h1>Welcome to <span class="gradient-text">Zorly.</span></h1>
+            <p class="lead">Your place to connect, build communities, and keep conversations going. Find the guides and answers you need to get comfortable with Zorly.</p>
+            <div class="hero-panel">
+              <div class="hero-copy"><span class="hero-kicker">START HERE</span><h2>Make yourself at home.</h2><p>New to Zorly? Follow the quick start guide and learn the basics in a few minutes.</p><a class="primary-button" href="#quick-start">Explore the basics <span>→</span></a></div>
+              <div class="hero-orbit"><div class="orbit-ring ring-one"></div><div class="orbit-ring ring-two"></div><div class="orbit-core">z</div><span class="orbit-star star-a">✦</span><span class="orbit-star star-b">✧</span><span class="orbit-star star-c">✦</span></div>
+            </div>
+            <h2 class="section-heading">Explore the guides</h2>
+            <div class="guide-grid">
+              <a class="guide-card" href="#quick-start"><span class="guide-icon purple">✦</span><strong>Quick start</strong><span>Get started and find your way around.</span><b>Read guide →</b></a>
+              <a class="guide-card" href="#communities"><span class="guide-icon blue">▦</span><strong>Communities</strong><span>Learn about community spaces and invites.</span><b>Read guide →</b></a>
+              <a class="guide-card" href="#channels"><span class="guide-icon pink">#</span><strong>Chat & messages</strong><span>Understand channels and conversations.</span><b>Read guide →</b></a>
+              <a class="guide-card" href="#faq"><span class="guide-icon amber">?</span><strong>Common questions</strong><span>Quick answers to common questions.</span><b>Read guide →</b></a>
+            </div>
+            <div class="callout"><span class="callout-icon">ⓘ</span><p><strong>Still evolving</strong><br>Zorly is actively being developed. Some features or settings may look different as updates roll out. These docs focus on the features currently available.</p></div>
+          </section>
+
+          <section class="doc-section" id="quick-start" data-title="Quick start">
+            <div class="eyebrow">GETTING STARTED</div><h1>Quick start</h1><p class="lead">A quick tour to help you get going with Zorly.</p>
+            <h2>1. Open Zorly</h2><p>Visit <a href="https://zorly.dpdns.org">zorly.dpdns.org</a> in a modern browser. Zorly is a web app, so you can use it without installing a desktop program.</p>
+            <h2>2. Create an account or sign in</h2><p>Use the account screen to register a new account or sign in to an existing one. Keep your login details private.</p>
+            <h2>3. Find your communities</h2><p>Use the community area to open a space you belong to, or join one using an invite link shared by its members.</p>
+            <h2>4. Start a conversation</h2><p>Open a text channel to join the conversation. You can also use direct messages to chat privately with friends where that feature is available.</p>
+            <div class="callout"><span class="callout-icon">✦</span><p><strong>Tip</strong><br>Bookmark the Zorly website in your browser so you can get back to your communities quickly.</p></div>
+          </section>
+
+          <section class="doc-section" id="account" data-title="Your account">
+            <div class="eyebrow">GETTING STARTED</div><h1>Your account</h1><p class="lead">Your account is how you access Zorly and your communities.</p>
+            <h2>Create an account</h2><ol><li>Open the Zorly website.</li><li>Choose the option to create an account.</li><li>Enter the information requested on the registration screen.</li><li>Complete the on-screen steps to finish registering.</li></ol>
+            <h2>Sign in</h2><p>Choose the sign-in option and enter the details associated with your account. If sign-in does not work, check that the details are entered correctly and try again.</p>
+            <h2>Keep your account safe</h2><ul><li>Never share your password with anyone.</li><li>Avoid signing in on devices you do not trust.</li><li>Be careful with links asking you to enter your account details.</li></ul>
+            <p><strong>Note:</strong> Some profile and account settings may still be under development.</p>
+          </section>
+
+          <section class="doc-section" id="communities" data-title="Communities">
+            <div class="eyebrow">USING ZORLY</div><h1>Communities</h1><p class="lead">Communities bring people together around shared interests.</p>
+            <h2>Join with an invite</h2><p>Ask a community member or administrator for a valid invite link. Open the link and follow the instructions shown by Zorly. Only use invite links from people or places you trust.</p>
+            <h2>Explore a community</h2><p>Once you are in a community, use its navigation to find available channels and view the conversations you have permission to access.</p>
+            <h2>Community access</h2><p>What you can see and do may depend on your membership and the permissions assigned by the community team. If you cannot access a space, ask a community administrator to check your access.</p>
+          </section>
+
+          <section class="doc-section" id="channels" data-title="Channels & messages">
+            <div class="eyebrow">USING ZORLY</div><h1>Channels & messages</h1><p class="lead">Channels keep community conversations organised by topic.</p>
+            <h2>Open a text channel</h2><p>Select a channel from the community navigation to view its conversation. Choose a channel that matches the topic you want to discuss.</p>
+            <h2>Send a message</h2><p>Use the message composer when it is available, write your message, and submit it. Keep conversations respectful and follow the community's rules.</p>
+            <h2>Can't see a channel?</h2><p>The channel may be restricted to certain members or roles, or it may not be available in that community. Contact a community administrator if you think you should have access.</p>
+            <div class="callout"><span class="callout-icon">ⓘ</span><p><strong>Feature availability</strong><br>This guide covers text conversations. Voice features are not documented as available functionality.</p></div>
+          </section>
+
+          <section class="doc-section" id="friends" data-title="Friends & DMs">
+            <div class="eyebrow">USING ZORLY</div><h1>Friends & direct messages</h1><p class="lead">Connect with people and continue conversations outside community channels.</p>
+            <h2>Friend requests</h2><p>Zorly includes friend request functionality. Use the friends area to manage connection requests that appear in your account.</p>
+            <h2>Direct messages</h2><p>Direct messages let you have a one-to-one conversation with another user where messaging is available. Make sure you are contacting the right person before sharing personal information.</p>
+            <h2>Be thoughtful</h2><p>Only accept requests from people you recognise or trust. Do not share private details with someone just because they contacted you.</p>
+          </section>
+
+          <section class="doc-section" id="roles" data-title="Members & roles">
+            <div class="eyebrow">USING ZORLY</div><h1>Members & roles</h1><p class="lead">Community membership and roles help determine access.</p>
+            <h2>Members</h2><p>Community member lists help you see who belongs to a community, depending on what the community makes visible.</p>
+            <h2>Roles and permissions</h2><p>Roles can be used to organise members and control access to community areas. The actions available to you depend on your assigned permissions.</p>
+            <h2>Need a permission changed?</h2><p>Ask a community owner or administrator. Do not attempt to bypass restrictions on channels or other community spaces.</p>
+          </section>
+
+          <section class="doc-section" id="safety" data-title="Safety & privacy">
+            <div class="eyebrow">HELP</div><h1>Safety & privacy</h1><p class="lead">A few simple habits can help keep your Zorly experience safer.</p>
+            <ul><li>Keep your password and sign-in details to yourself.</li><li>Think carefully before sharing personal information in messages or community spaces.</li><li>Be cautious with unexpected links, files, and requests.</li><li>Use communities and invite links you trust.</li><li>If someone is making you uncomfortable, step away and seek help from a trusted adult or the relevant community administrator.</li></ul>
+            <h2>Privacy reminder</h2><p>Only share information you are comfortable making visible to the people who can access that conversation or space.</p>
+          </section>
+
+          <section class="doc-section" id="faq" data-title="FAQ">
+            <div class="eyebrow">HELP</div><h1>Frequently asked questions</h1><p class="lead">Quick answers to common Zorly questions.</p>
+            <div class="faq-list">
+              <details><summary>Do I need to install Zorly?</summary><p>No. Zorly is accessed through its website in a browser.</p></details>
+              <details><summary>How do I join a community?</summary><p>Ask a member or administrator for an invite link, then follow the instructions after opening it.</p></details>
+              <details><summary>Why can't I see a channel?</summary><p>You may not have permission to view it, or it may not be available in that community. Ask an administrator if you need access.</p></details>
+              <details><summary>Can I send private messages?</summary><p>Zorly includes direct-message functionality. Availability may depend on the account and current app version.</p></details>
+              <details><summary>Does Zorly support voice calls?</summary><p>Voice functionality is not listed as currently available in these docs. Check future updates for changes.</p></details>
+              <details><summary>Where can I find the latest version?</summary><p>Open the Zorly website. Updates to the web app are made there.</p></details>
+            </div>
+          </section>
+
+          <section class="doc-section" id="troubleshooting" data-title="Troubleshooting">
+            <div class="eyebrow">HELP</div><h1>Troubleshooting</h1><p class="lead">Try these basic steps if something is not working as expected.</p>
+            <h2>The website is not loading</h2><ul><li>Check that your internet connection is working.</li><li>Refresh the page.</li><li>Try opening Zorly in another modern browser.</li><li>If you are using a content blocker or strict browser setting, check whether it is blocking site features.</li></ul>
+            <h2>I can't sign in</h2><ul><li>Check your login details carefully.</li><li>Make sure you are using the correct Zorly website address.</li><li>Refresh the page and try again.</li></ul>
+            <h2>A feature is not responding</h2><p>Refresh the page and try again. If the issue continues, note what you were doing and any error message shown so it can be reported clearly.</p>
+            <h2>Still stuck?</h2><p>Visit the <a href="https://zorly.dpdns.org">Zorly website</a> and use the support route provided by the project when available.</p>
+          </section>
+
+          <footer class="doc-footer"><span>© <span id="year"></span> Zorly</span><span>Made for your community.</span><a href="https://zorly.dpdns.org">zorly.dpdns.org ↗</a></footer>
+        </article>
+      </div>
+    </main>
+  </div>
+  <script src="script.js"></script>
+</body>
+</html>
