@@ -34,3 +34,8 @@ Documentation describes currently documented Zorly functionality. Features still
 ## Latest documented update
 
 The help center now includes release notes for message reactions, editing and deleting community messages, channel-local message filtering, and free profile customisation. The message search guide is intentionally described as a filter over the currently loaded channel history, not a global search feature.
+
+
+## New guides
+
+Added documentation for channel categories, text and voice channel creation, joining audio-only peer-to-peer voice rooms, microphone permissions, and known TURN/network limitations.
