@@ -1,6 +1,6 @@
 # Zorly Documentation
 
-The public help center for [Zorly](https://zorly.dpdns.org).
+The public help center for [Zorly](https://zorly.christygijo82.workers.dev).
 
 ## What this repository contains
 
