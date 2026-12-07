@@ -26,6 +26,7 @@
         <div class="nav-group-label">USING ZORLY</div>
         <a class="nav-link" href="#communities" data-section="communities"><span class="nav-icon">▦</span>Communities</a>
         <a class="nav-link" href="#channels" data-section="channels"><span class="nav-icon">#</span>Channels & messages</a><a class="nav-link" href="#categories-voice" data-section="categories-voice"><span class="nav-icon">◖</span>Categories & voice</a><a class="nav-link" href="#updates" data-section="updates"><span class="nav-icon">✧</span>Latest updates</a>
+        <a class="nav-link" href="#responsive" data-section="responsive"><span class="nav-icon">▣</span>Phone & computer</a>
         <a class="nav-link" href="#friends" data-section="friends"><span class="nav-icon">♡</span>Friends & DMs</a>
         <a class="nav-link" href="#roles" data-section="roles"><span class="nav-icon">♙</span>Members & roles</a>
         <div class="nav-group-label">HELP</div>
@@ -108,16 +109,18 @@
             <h2>Open a text channel</h2><p>Select a channel from the community navigation to view its conversation. Choose a channel that matches the topic you want to discuss.</p>
             <h2>Send a message</h2><p>Use the message composer when it is available, write your message, and submit it. Keep conversations respectful and follow the community's rules.</p>
             <h2>Can't see a channel?</h2><p>The channel may be restricted to certain members or roles, or it may not be available in that community. Contact a community administrator if you think you should have access.</p>
-            <div class="callout"><span class="callout-icon">ⓘ</span><p><strong>Feature availability</strong><br>This guide covers text conversations. Voice features are not documented as available functionality.</p></div>
+            <div class="callout"><span class="callout-icon">ⓘ</span><p><strong>Voice channels</strong><br>Voice rooms are audio-only. Your browser asks for microphone permission when you join. Some networks may not connect directly; voice reliability and group size are still being improved.</p></div>
           </section>
 
 <section class="doc-section" id="updates" data-title="Latest updates">
-            <div class="eyebrow">RELEASE NOTES</div><h1>Latest updates</h1><p class="lead">A record of the latest user-facing improvements to Zorly.</p>
-            <h2>Message reactions</h2><p>React to messages in community text channels with thumbs up, hearts, laughter, celebration, eyes, and fire. Your reaction is saved to your account, and selecting it again removes your reaction.</p>
-            <h2>Edit and delete your messages</h2><p>Use the Edit action on your own message to change its text, or Delete to remove it. Community owners, admins, and moderators can also delete messages when moderation is needed.</p>
-            <h2>Search the open channel</h2><p>Use the search field in the top bar to filter the messages currently loaded in the selected text channel by message text or sender name. This is a local filter, not a full server-wide message search.</p>
-            <h2>Free profile customisation</h2><p>Every account can choose an avatar decoration, profile accent colour, banner colour, and About Me text without a paid tier.</p>
-            <div class="callout"><span class="callout-icon">ⓘ</span><p><strong>Availability</strong><br>These notes describe code committed to the main GitHub repository. They appear on the live site only after the Cloudflare Worker is deployed successfully.</p></div>
+            <div class="eyebrow">RELEASE NOTES</div><h1>Zorly updates</h1><p class="lead">A public record of improvements and changes to the Zorly experience.</p>
+            <h2>Responsive experience</h2><p>The interface has been refined for phone, tablet, and desktop layouts. Smaller screens receive a compact navigation rail, slide-out community sidebar, tighter chat spacing, touch-friendly composer controls, and floating member panels. Wider screens keep the multi-panel layout.</p>
+            <h2>Community organisation</h2><p>Communities can organise channels into categories and create text or voice channels inside a category.</p>
+            <h2>Audio-only voice rooms</h2><p>Members can join voice rooms, see who is connected, mute their microphone, and disconnect. The browser requests microphone permission when joining. Direct peer-to-peer connections may not work on every network, and voice is currently intended for small groups.</p>
+            <h2>Message reactions and controls</h2><p>React to messages, edit your own messages, and delete your own messages. Community owners, admins, and moderators can also delete messages when moderation is needed.</p>
+            <h2>Channel message filtering</h2><p>Use the search field to filter messages currently loaded in the selected channel by message text or sender name. This is not a global search across every community.</p>
+            <h2>Free profile customisation</h2><p>Choose an avatar decoration, profile accent colour, banner colour, and About Me text without a paid cosmetic tier.</p>
+            <div class="callout"><span class="callout-icon">ⓘ</span><p><strong>Release status</strong><br>These notes describe the public feature set. Voice reliability and some mobile browser behaviours still need testing across more devices and networks.</p></div>
           </section>
 
                     <section class="doc-section" id="friends" data-title="Friends & DMs">
@@ -158,6 +161,15 @@
             <h2>I can't sign in</h2><ul><li>Check your login details carefully.</li><li>Make sure you are using the correct Zorly website address.</li><li>Refresh the page and try again.</li></ul>
             <h2>A feature is not responding</h2><p>Refresh the page and try again. If the issue continues, note what you were doing and any error message shown so it can be reported clearly.</p>
             <h2>Still stuck?</h2><p>Visit the <a href="https://zorly.dpdns.org">Zorly website</a> and use the support route provided by the project when available.</p>
+          </section>
+
+          <section class="doc-section" id="responsive" data-title="Phone & computer">
+            <div class="eyebrow">GET THE BEST EXPERIENCE</div><h1>Use Zorly on any screen</h1><p class="lead">Zorly is designed to run in a modern web browser on phones, tablets, laptops, and desktop computers. You do not need a separate desktop installer.</p>
+            <h2>On a phone</h2><ol><li>Open the Zorly website in your mobile browser.</li><li>Sign in and tap the menu button to open the community and channel sidebar.</li><li>Choose a text channel to read and send messages.</li><li>Use the member button to open the member list when it is available.</li><li>For voice rooms, allow microphone access only when you intend to join.</li></ol>
+            <h2>On a computer</h2><ol><li>Open Zorly in a current version of Chrome, Edge, Firefox, or Safari.</li><li>Use the left navigation rail and channel sidebar to move between communities.</li><li>Use the member panel and channel search from the top bar where available.</li><li>Keep your browser window wide enough to view the side panels comfortably.</li></ol>
+            <h2>Screen sizes and layout</h2><p>The interface adapts to the available screen width. On smaller screens, navigation and member lists can open as panels so the conversation has more room. On wider screens, the navigation and member list can remain alongside the chat.</p>
+            <h2>If something looks cramped</h2><ul><li>Refresh the page after an update.</li><li>Try your browser's normal zoom level.</li><li>Close an open sidebar or member panel to give the chat more space.</li><li>Update your browser if buttons, menus, or audio controls do not respond.</li></ul>
+            <div class="callout"><span class="callout-icon">ⓘ</span><p><strong>Voice note</strong><br>Voice is currently audio-only and uses browser microphone permissions. Direct connections may fail on some networks. Do not join a voice room unless you are comfortable sharing live audio with its participants.</p></div>
           </section>
 
           <footer class="doc-footer"><span>© <span id="year"></span> Zorly</span><span>Made for your community.</span><a href="https://zorly.dpdns.org">zorly.dpdns.org ↗</a></footer>
