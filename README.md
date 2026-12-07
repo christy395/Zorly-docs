@@ -26,4 +26,4 @@ Open `index.html` in a modern browser, or serve this folder with any static file
 
 ## Current coverage
 
-The help center explains account setup, communities, channels and messages, categories, audio-only voice rooms, profiles, privacy, troubleshooting, and responsive phone/desktop navigation. It also publishes the Privacy Policy, Terms of Service (Terms of Use), and a plain-language summary of data collected or processed by Zorly.
+The help center explains account setup, communities, channels and messages, categories, audio-only voice rooms, profiles, privacy, troubleshooting, keyboard shortcuts, and responsive phone/desktop navigation. It also publishes the Privacy Policy, Terms of Service (Terms of Use), a plain-language summary of data collected or processed by Zorly, and release notes for recent improvements.
