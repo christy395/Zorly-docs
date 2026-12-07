@@ -5,6 +5,9 @@ The public help center for [Zorly](https://zorly.dpdns.org).
 ## What this repository contains
 
 - `index.html` — help center content and navigation
+- `privacy.html` — Privacy Policy
+- `terms.html` — Terms of Service (also called Terms of Use)
+- `data-we-collect.html` — plain-language data collection summary
 - `styles.css` — responsive documentation design
 - `script.js` — section navigation, mobile menu, and documentation search
 - `_headers` — response headers for the published documentation site
@@ -23,4 +26,4 @@ Open `index.html` in a modern browser, or serve this folder with any static file
 
 ## Current coverage
 
-The help center explains account setup, communities, channels and messages, categories, audio-only voice rooms, profiles, privacy, troubleshooting, and responsive phone/desktop navigation.
+The help center explains account setup, communities, channels and messages, categories, audio-only voice rooms, profiles, privacy, troubleshooting, and responsive phone/desktop navigation. It also publishes the Privacy Policy, Terms of Service (Terms of Use), and a plain-language summary of data collected or processed by Zorly.
