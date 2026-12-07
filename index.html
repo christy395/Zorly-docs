@@ -113,14 +113,23 @@
           </section>
 
 <section class="doc-section" id="updates" data-title="Latest updates">
-            <div class="eyebrow">RELEASE NOTES</div><h1>Zorly 1.0.0</h1><p class="lead">Public release notes · 7 December 2026. A record of improvements and changes to the Zorly experience.</p>
-            <h2>Responsive experience</h2><p>The interface has been refined for phone, tablet, and desktop layouts. Smaller screens receive a compact navigation rail, slide-out community sidebar, tighter chat spacing, touch-friendly composer controls, and floating member panels. Wider screens keep the multi-panel layout.</p>
-            <h2>Community organisation</h2><p>Communities can organise channels into categories and create text or voice channels inside a category.</p>
-            <h2>Audio-only voice rooms</h2><p>Members can join voice rooms, see who is connected, mute their microphone, and disconnect. The browser requests microphone permission when joining. Direct peer-to-peer connections may not work on every network, and voice is currently intended for small groups.</p>
-            <h2>Message reactions and controls</h2><p>React to messages, edit your own messages, and delete your own messages. Community owners, admins, and moderators can also delete messages when moderation is needed.</p>
-            <h2>Channel message filtering</h2><p>Use the search field to filter messages currently loaded in the selected channel by message text or sender name. This is not a global search across every community.</p>
-            <h2>Free profile customisation</h2><p>Choose an avatar decoration, profile accent colour, banner colour, and About Me text without a paid cosmetic tier.</p>
-            <div class="callout"><span class="callout-icon">ⓘ</span><p><strong>Release status</strong><br>These notes describe the public feature set. Voice reliability and some mobile browser behaviours still need testing across more devices and networks.</p></div>
+            <div class="eyebrow">RELEASE NOTES</div><h1>Zorly quality-of-life update</h1><p class="lead">Release notes · 7 December 2026. More than twelve usability, accessibility, and reliability improvements.</p>
+            <h2>1. Live message character counter</h2><p>The composer now shows how many of the 2,000 allowed characters have been typed.</p>
+            <h2>2. Safer send button state</h2><p>The send button stays disabled while the composer is empty or a message is being submitted.</p>
+            <h2>3. Per-conversation draft saving</h2><p>Unsent text drafts are kept in the current browser tab session separately for each channel and direct message. Drafts are cleared when sent.</p>
+            <h2>4. Copy message action</h2><p>Each message now has a Copy action to place its text on the clipboard.</p>
+            <h2>5. Full message timestamps</h2><p>Hovering or focusing a message time can reveal the full local date and time.</p>
+            <h2>6. Keyboard shortcuts</h2><p>Use Ctrl + K on Windows/Linux or Command + K on macOS to jump to channel search. Escape closes open panels and dialogs, and clears an active search first.</p>
+            <h2>7. Dynamic browser tab titles</h2><p>The browser tab title now reflects the current channel, direct message, or voice room.</p>
+            <h2>8. Offline connection notice</h2><p>Zorly displays a visible notice when the browser loses its network connection and reports when connectivity returns.</p>
+            <h2>9. Refresh after reconnecting</h2><p>When the browser comes back online, the open conversation is refreshed so newer messages can appear.</p>
+            <h2>10. Background polling improvements</h2><p>Automatic message refresh pauses while the browser tab is hidden and resumes when the tab becomes visible.</p>
+            <h2>11. Less frequent background requests</h2><p>Foreground message polling now runs every five seconds instead of every four seconds, reducing routine background traffic.</p>
+            <h2>12. Mobile navigation closes after selection</h2><p>The slide-out sidebar closes after a channel or direct message is selected, leaving more screen space for the conversation.</p>
+            <h2>13. Accessible status announcements</h2><p>Toast notifications and connection status use status announcements for assistive technologies.</p>
+            <h2>14. Legal links on sign-in</h2><p>The sign-in and registration screen now links to the Privacy Policy and Terms of Service.</p>
+            <h2>15. Small interface polish</h2><p>Composer status, copy controls, and navigation feedback have been refined for smaller screens and keyboard use.</p>
+            <div class="callout"><span class="callout-icon">ⓘ</span><p><strong>Important</strong><br>Drafts are stored in the browser tab's session storage and are not uploaded as messages until you send them. This update does not add message encryption, global search, or a guarantee of offline message delivery.</p></div>
           </section>
 
                     <section class="doc-section" id="friends" data-title="Friends & DMs">
